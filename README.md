@@ -19,6 +19,7 @@
 - 🤖 Crio **robôs em Python** que coletam dados, preenchem sistemas e avisam pelo Telegram
 - 🧠 Uso **IA (API do Claude)** dentro das automações para escrever e analisar textos
 - 🌱 Aprendo fazendo: cada projeto aqui resolve um problema real
+- 📊 Analiso dados com **Pandas** e transformo números em recomendações de negócio
 - 🎯 Procuro **estágio** em automação, dados ou IA e **projetos freelance**
 
 ---
@@ -27,7 +28,7 @@
 
 | Projeto | O que faz | Tecnologias |
 |---|---|---|
-| 🤖 **[robo-99freelas](https://github.com/kennedyGama7/robo-99freelas)** | Busca projetos, dá nota, escreve propostas com IA, pede aprovação no Telegram e envia. Tem painel com botões. | Python · Playwright · Claude API · Telegram · Tkinter |
+| 📊 **[analise-ecommerce-brasil](https://github.com/kennedyGama7/analise-ecommerce-brasil)** | Analisa 100 mil pedidos reais e mostra que atraso na entrega derruba a nota do cliente de 4,3 para 2,6. | Python · Pandas · Matplotlib · Jupyter |
 | 💰 **[monitor-precos-playwright](https://github.com/kennedyGama7/monitor-precos-playwright)** | Acompanha preços de produtos e avisa no Telegram quando cai. | Python · Playwright · Telegram Bot API |
 | 🧾 **[financial-entry-automation](https://github.com/kennedyGama7/financial-entry-automation)** | Lê planilhas e faz lançamentos financeiros num sistema web sozinho. | Python · Playwright · OpenPyXL |
 | 🔎 **[remoteok-job-scraper](https://github.com/kennedyGama7/remoteok-job-scraper)** | Coleta vagas remotas e exporta para Excel. | Python · Web scraping · OpenPyXL |
@@ -38,6 +39,8 @@
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas">
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter">
   <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright">
   <img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white" alt="Selenium">
   <img src="https://img.shields.io/badge/Claude_API-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude API">
