@@ -30,7 +30,7 @@
 |---|---|---|
 | 🤖 **[ia-classificador-avaliacoes](https://github.com/kennedyGama7/ia-classificador-avaliacoes)** | Modelo de NLP que lê comentários de clientes em português, acerta **92%** e encontra **95%** das avaliações negativas, apontando o motivo da reclamação | scikit-learn · TF-IDF · Pandas · pytest |
 | 🏦 **[pipeline-indicadores-economicos](https://github.com/kennedyGama7/pipeline-indicadores-economicos)** | Pipeline ETL que coleta IPCA, Selic e dólar da API do Banco Central, grava em SQL e **se atualiza sozinho todo mês** | Python · SQL/SQLite · GitHub Actions · pytest |
-| 📈 **[dashboard-ecommerce-streamlit](https://github.com/kennedyGama7/dashboard-ecommerce-streamlit)** | Dashboard interativo com filtros: vendas, entregas e satisfação de 96 mil pedidos | Streamlit · Plotly · Pandas · pytest |
+| 📈 **[dashboard-ecommerce-streamlit](https://github.com/kennedyGama7/dashboard-ecommerce-streamlit)** | Dashboard interativo com filtros: vendas, entregas e satisfação de 96 mil pedidos · **[ver ao vivo](https://dashboard-olist-kennedygama7.streamlit.app/)** | Streamlit · Plotly · Pandas · pytest |
 | 🛒 **[analise-ecommerce-brasil](https://github.com/kennedyGama7/analise-ecommerce-brasil)** | Análise de 100 mil pedidos reais: atraso na entrega derruba a nota do cliente de 4,3 para 2,6 | Pandas · Matplotlib · Jupyter |
 
 ### ⚙️ Automação
