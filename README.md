@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/jo%C3%A3o-kennedy-gama/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/kennedygama/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <img src="https://img.shields.io/badge/Aberto_a-Freelas_e_Est%C3%A1gio-16a34a?style=for-the-badge" alt="Aberto a freelas e estágio">
   <img src="https://img.shields.io/badge/Local-ABC_%2F_S%C3%A3o_Paulo-334155?style=for-the-badge" alt="ABC / São Paulo">
 </p>
@@ -75,4 +75,4 @@
 
 ---
 
-<p align="center"><i>Quer automatizar alguma tarefa? Me chama no <a href="https://www.linkedin.com/in/jo%C3%A3o-kennedy-gama/">LinkedIn</a>.</i></p>
+<p align="center"><i>Quer automatizar alguma tarefa? Me chama no <a href="https://www.linkedin.com/in/kennedygama/">LinkedIn</a>.</i></p>
